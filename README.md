@@ -1,4 +1,4 @@
-# Hi, I'm Jun Jia 👋
+# Hi, I'm Giai 👋
 
 I build backend APIs, database-driven applications, semantic search systems, and AI-powered workflows.
 
